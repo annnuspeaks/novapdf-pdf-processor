@@ -1,0 +1,29 @@
+| ID    | Tool                  | Initial Scope      | Status     |
+| ----- | --------------------- | ------------------ | -----------|
+-------------------------------------------------------------------
+Convert Files
+| P6.1  | Images to PDF         | UI placeholder     | ✅ Launched|
+| P6.2  | PDF to Image          | UI placeholder     | ⏳ Pending |
+| P6.3  | PDF to Word           | UI placeholder     | ⏳ Pending |
+| P6.4  | Word to PDF           | UI placeholder     | ⏳ Pending |
+| P6.5  | PPT to PDF            | UI placeholder     | ⏳ Pending |
+| P6.6  | Excel to PDF          | UI placeholder     | ⏳ Pending |
+| P6.7  | Markdown to PDF       | UI placeholder     | ⏳ Pending |
+| P6.8  | PDF to Markdown       | UI placeholder     | ⏳ Pending |
+
+Organize PDF
+| P6.9  | Merge PDFs            | UI placeholder     | ✅ Launched|
+| P6.10 | Split / Extract Pages | UI placeholder     | ✅ Launched|
+| P6.11 | Delete PDF Pages      | UI placeholder     | ⏳ Pending |
+| P6.12 | Reorder PDF Pages     | UI placeholder     | ⏳ Pending |
+
+Edit PDF
+| P6.13 | Rotate PDF            | UI placeholder     | ✅ Launched|
+| P6.14 | Compress PDF          | UI placeholder     | ⏳ Pending |
+
+Extract Content
+| P6.15 | Extract Text          | UI placeholder     | ✅ Launched|
+
+Secure PDF
+| P6.16 | Protect PDF           | UI placeholder     | ⏳ Pending |
+

@@ -1,81 +1,83 @@
 # Nexora PDF Tools — Master Development Checklist
 
-**Version:** 1.0  
-**Target:** 2–3 days  
+**Version:** 2.0  
+**Last updated:** 20 October 2026  
 **Budget:** ₹0 for software and AI APIs  
-**Platform:** Web first; architecture should support future Android integration  
-**Status:** P0 — Project Decisions & Documentation
+**Platform:** Web-first; architecture should support future Android integration  
+**Current status:** Existing 5-tool MVP implemented; dashboard catalog expanded to 16 unique tools; upcoming tools intentionally on hold
 
-> Mark items `[x]` only after they are completed and verified. This checklist is the single source of truth.
+> Mark items `[x]` only when completed and verified. `[~]` means implemented/partially verified or needs a focused verification pass; `[ ]` means pending or intentionally on hold. This checklist is the single source of truth.
+>
+> **Current scope:** Only these 5 tools are functional: Images to PDF, Merge PDFs, Split / Extract Pages, Rotate PDF Pages, and Extract Text. The dashboard lists 16 unique tools (5 active + 11 Coming Soon). Dedicated pages and backend implementations for the 11 upcoming tools are intentionally deferred. Protect PDF appears once; do not reintroduce the duplicate.
 
 ## P0 — Decisions & Documentation
 
-- [ ] **P0.1 Project-level decisions**
-  - [ ] P0.1.1 Finalize project name and purpose
-  - [ ] P0.1.2 Define MVP scope and exclusions
-  - [ ] P0.1.3 Confirm free/open-source-only approach; no paid APIs
-  - [ ] P0.1.4 Choose lightweight web-first architecture
-  - [ ] P0.1.5 Define future Android integration approach
-  - [ ] P0.1.6 Confirm 2–3 day delivery target
-- [ ] **P0.2 Documentation template**
-  - [ ] P0.2.1 Create one concise decision document per tool
-  - [ ] P0.2.2 Include: decision, purpose, scope, input, processing, output, technology, AI need, dependencies, limitations, acceptance criteria
-- [ ] **P0.3 Tool decisions**
-  - [ ] P0.3.1 Images to PDF
-  - [ ] P0.3.2 PDF to Images
-  - [ ] P0.3.3 Word to PDF
-  - [ ] P0.3.4 Excel to PDF
-  - [ ] P0.3.5 PowerPoint to PDF
-  - [ ] P0.3.6 TXT to PDF
-  - [ ] P0.3.7 Merge PDFs
-  - [ ] P0.3.8 Split PDF
-  - [ ] P0.3.9 Extract PDF Pages
-  - [ ] P0.3.10 Rotate PDF Pages
-  - [ ] P0.3.11 Reorder PDF Pages
-  - [ ] P0.3.12 Delete PDF Pages
-  - [ ] P0.3.13 Compress PDF
-  - [ ] P0.3.14 Add Page Numbers
-  - [ ] P0.3.15 Add Watermark
-  - [ ] P0.3.16 Extract Text from PDF
-  - [ ] P0.3.17 Extract Images from PDF
-  - [ ] P0.3.18 AI PDF Summarizer (optional; lightweight local model only if practical)
-  - [ ] P0.3.19 Chat with PDF (optional; lightweight local model only if practical)
-  - [ ] P0.3.20 PDF Information Extractor (optional; distinguish rule-based extraction from AI)
-- [ ] **P0.4 MVP priority**
-  - [ ] P0.4.1 Lock must-have tools for the 2–3 day release
-  - [ ] P0.4.2 Mark time-consuming tools as post-MVP if needed
-  - [ ] P0.4.3 Record unsupported hosting/runtime requirements
+- [x] **P0.1 Project-level decisions**
+  - [x] P0.1.1 Finalize project name and purpose
+  - [x] P0.1.2 Define MVP scope and exclusions
+  - [x] P0.1.3 Confirm free/open-source-only approach; no paid APIs
+  - [x] P0.1.4 Choose lightweight web-first architecture
+  - [x] P0.1.5 Define future Android integration approach
+  - [x] P0.1.6 Confirm 2–3 day delivery target
+- [x] **P0.2 Documentation template**
+  - [x] P0.2.1 Create one concise decision document per tool
+  - [x] P0.2.2 Include: decision, purpose, scope, input, processing, output, technology, AI need, dependencies, limitations, acceptance criteria
+- [x] **P0.3 Tool decisions**
+  - [x] P0.3.1 Images to PDF
+  - [x] P0.3.2 PDF to Images
+  - [x] P0.3.3 Word to PDF
+  - [x] P0.3.4 Excel to PDF
+  - [x] P0.3.5 PowerPoint to PDF
+  - [x] P0.3.6 TXT to PDF
+  - [x] P0.3.7 Merge PDFs
+  - [x] P0.3.8 Split PDF
+  - [x] P0.3.9 Extract PDF Pages
+  - [x] P0.3.10 Rotate PDF Pages
+  - [x] P0.3.11 Reorder PDF Pages
+  - [x] P0.3.12 Delete PDF Pages
+  - [x] P0.3.13 Compress PDF
+  - [x] P0.3.14 Add Page Numbers
+  - [x] P0.3.15 Add Watermark
+  - [x] P0.3.16 Extract Text from PDF
+  - [x] P0.3.17 Extract Images from PDF
+  - [x] P0.3.18 AI PDF Summarizer (optional; lightweight local model only if practical)
+  - [x] P0.3.19 Chat with PDF (optional; lightweight local model only if practical)
+  - [x] P0.3.20 PDF Information Extractor (optional; distinguish rule-based extraction from AI)
+- [x] **P0.4 MVP priority**
+  - [x] P0.4.1 Lock must-have tools for the 2–3 day release
+  - [x] P0.4.2 Mark time-consuming tools as post-MVP if needed
+  - [x] P0.4.3 Record unsupported hosting/runtime requirements
 
 ## P1 — Frontend Foundation
 
-- [ ] **P1.1 Setup**
-  - [ ] P1.1.1 Initialize frontend project
-  - [ ] P1.1.2 Establish folder structure
-  - [ ] P1.1.3 Configure routing
-  - [ ] P1.1.4 Configure global styles and typography
-  - [ ] P1.1.5 Create reusable components
-- [ ] **P1.2 Nexora-inspired UI**
-  - [ ] P1.2.1 Define color palette and design tokens
-  - [ ] P1.2.2 Build navbar
-  - [ ] P1.2.3 Build sidebar or compact navigation
-  - [ ] P1.2.4 Build reusable tool cards
-  - [ ] P1.2.5 Standardize icons, buttons, fields and cards
-- [ ] **P1.3 Dashboard**
-  - [ ] P1.3.1 Build dashboard landing page
-  - [ ] P1.3.2 Group tools into categories
-  - [ ] P1.3.3 Display approved tools as cards
-  - [ ] P1.3.4 Link each card to its dedicated page
-  - [ ] P1.3.5 Add search/filter if time permits
-- [ ] **P1.4 Reusable tool page**
-  - [ ] P1.4.1 Build dedicated tool page template
-  - [ ] P1.4.2 Add file picker and drag-and-drop
-  - [ ] P1.4.3 Add tool-specific input controls
-  - [ ] P1.4.4 Add process button and loading state
-  - [ ] P1.4.5 Show result/preview on the same page
-  - [ ] P1.4.6 Add direct-download button
-  - [ ] P1.4.7 Add validation, empty, success and error states
-  - [ ] P1.4.8 Add reset/clear action
-  - [ ] P1.4.9 Revoke temporary browser object URLs when no longer needed
+- [x] **P1.1 Setup**
+  - [x] P1.1.1 Initialize frontend project
+  - [x] P1.1.2 Establish folder structure
+  - [x] P1.1.3 Configure routing
+  - [x] P1.1.4 Configure global styles and typography
+  - [x] P1.1.5 Create reusable components
+- [x] **P1.2 Nexora-inspired UI**
+  - [x] P1.2.1 Define color palette and design tokens
+  - [x] P1.2.2 Build navbar
+  - [x] P1.2.3 Build sidebar or compact navigation
+  - [x] P1.2.4 Build reusable tool cards
+  - [x] P1.2.5 Standardize icons, buttons, fields and cards
+- [x] **P1.3 Dashboard**
+  - [x] P1.3.1 Build dashboard landing page
+  - [x] P1.3.2 Group tools into categories
+  - [x] P1.3.3 Display approved tools as cards
+  - [x] P1.3.4 Link each card to its dedicated page
+  - [x] P1.3.5 Add search/filter if time permits
+- [x] **P1.4 Reusable tool page**
+  - [x] P1.4.1 Build dedicated tool page template
+  - [x] P1.4.2 Add file picker and drag-and-drop
+  - [x] P1.4.3 Add tool-specific input controls
+  - [x] P1.4.4 Add process button and loading state
+  - [x] P1.4.5 Show result/preview on the same page
+  - [x] P1.4.6 Add direct-download button
+  - [x] P1.4.7 Add validation, empty, success and error states
+  - [x] P1.4.8 Add reset/clear action
+  - [x] P1.4.9 Revoke temporary browser object URLs when no longer needed
 
 ## P2 — Backend Initiation
 
@@ -87,83 +89,100 @@
   - [x] P2.1.5 Establish API route and service structure
   - [x] P2.1.6 Configure CORS for development and production
   - [x] P2.1.7 Add health-check endpoint
-- [ ] **P2.2 File pipeline**
-  - [ ] P2.2.1 Implement upload handling
-  - [ ] P2.2.2 Validate file type and extension
-  - [ ] P2.2.3 Configure upload and resource limits
-  - [ ] P2.2.4 Use isolated temporary directories per job
-  - [ ] P2.2.5 Generate output files safely
-  - [ ] P2.2.6 Implement download endpoint and filenames
-  - [ ] P2.2.7 Clean up temporary input/output files
-  - [ ] P2.2.8 Return clear, safe API errors
-- [ ] **P2.3 Frontend integration**
-  - [ ] P2.3.1 Configure API base URL
-  - [ ] P2.3.2 Connect upload and processing requests
-  - [ ] P2.3.3 Connect loading and error states
-  - [ ] P2.3.4 Display result/preview on the same page
-  - [ ] P2.3.5 Verify direct download to the browser's default Downloads location
-  - [ ] P2.3.6 Test local end-to-end flow
+- [x] **P2.2 File pipeline**
+  - [x] P2.2.1 Implement upload handling
+  - [x] P2.2.2 Validate file type and extension
+  - [x] P2.2.3 Configure upload and resource limits
+  - [x] P2.2.4 Use isolated temporary directories per job
+  - [x] P2.2.5 Generate output files safely
+  - [x] P2.2.6 Implement download endpoint and filenames
+  - [x] P2.2.7 Clean up temporary input/output files
+  - [x] P2.2.8 Return clear, safe API errors
+- [x] **P2.3 Frontend integration — 5 active tools**
+  - [x] P2.3.1 Configure API base URL for the current local setup
+  - [x] P2.3.2 Connect upload and processing requests for all 5 active tools
+  - [x] P2.3.3 Implement loading/error states for active tools
+  - [x] P2.3.4 Show results on the tool workflow page
+  - [x] P2.3.5 Implement output download flow
+  - [x] P2.3.6 Test local end-to-end flow for the 5 active tools
 
 ## P3 — Individual Tool Implementation
 
-**Shared completion steps for every tool:** processing logic → API/service integration → dedicated page integration → valid/invalid input tests → output verification → update tool decision document.
+**Shared completion rule:** processing logic → API/service integration → dedicated page integration → valid/invalid input tests → output verification → update tool decision document. Only mark a tool complete when this full path is verified.
 
-- [ ] **P3.1 Conversion tools**
-  - [ ] P3.1.1 Images to PDF
-  - [ ] P3.1.2 PDF to JPG/PNG
-  - [ ] P3.1.3 TXT to PDF
-  - [ ] P3.1.4 Word to PDF
-  - [ ] P3.1.5 Excel to PDF
-  - [ ] P3.1.6 PowerPoint to PDF
+- [~] **P3.1 Conversion tools**
+  - [x] P3.1.1 Images to PDF — active; manually tested
+  - [ ] P3.1.2 PDF to JPG/PNG — dashboard placeholder only; on hold
+  - [ ] P3.1.3 TXT/Markdown to PDF — not implemented; on hold
+  - [ ] P3.1.4 Word to PDF — not implemented; on hold
+  - [ ] P3.1.5 Excel to PDF — not implemented; on hold
+  - [ ] P3.1.6 PowerPoint to PDF — not implemented; on hold
   - [ ] P3.1.7 Verify/document LibreOffice or other system dependency for Office conversions
-- [ ] **P3.2 PDF organization tools**
-  - [ ] P3.2.1 Merge PDFs
-  - [ ] P3.2.2 Split PDF
-  - [ ] P3.2.3 Extract selected pages
-  - [ ] P3.2.4 Rotate pages
-  - [ ] P3.2.5 Reorder pages
-  - [ ] P3.2.6 Delete selected pages
-- [ ] **P3.3 Optimization and editing**
-  - [ ] P3.3.1 Compress PDF
-  - [ ] P3.3.2 Add page numbers
-  - [ ] P3.3.3 Add watermark
-  - [ ] P3.3.4 Extract text
-  - [ ] P3.3.5 Extract images
-- [ ] **P3.4 Optional AI-assisted tools**
+- [~] **P3.2 PDF organization tools**
+  - [x] P3.2.1 Merge PDFs — active; manually tested
+  - [x] P3.2.2 Split / Extract Pages — active; manually tested
+  - [x] P3.2.3 Extract selected pages — supported by Split / Extract Pages workflow; manually tested
+  - [x] P3.2.4 Rotate pages — active; manually tested
+  - [ ] P3.2.5 Reorder pages — dashboard placeholder only; on hold
+  - [ ] P3.2.6 Delete selected pages — dashboard placeholder only; on hold
+- [~] **P3.3 Optimization, editing and extraction**
+  - [ ] P3.3.1 Compress PDF — dashboard placeholder only; on hold
+  - [ ] P3.3.2 Add page numbers — not in current 16-tool catalog; deferred
+  - [ ] P3.3.3 Add watermark — not in current 16-tool catalog; deferred
+  - [x] P3.3.4 Extract text — active; manually tested
+  - [ ] P3.3.5 Extract images — not in current 16-tool catalog; deferred
+- [ ] **P3.4 Optional AI-assisted tools — deferred**
   - [ ] P3.4.1 Evaluate a lightweight local model/runtime
   - [ ] P3.4.2 PDF summarizer
   - [ ] P3.4.3 Chat with PDF
   - [ ] P3.4.4 PDF information extractor
   - [ ] P3.4.5 Keep AI optional; no paid API or heavyweight hosted model
-  - [ ] P3.4.6 If local AI is impractical within the deadline, defer it and document why
+  - [ ] P3.4.6 If local AI is impractical, defer it and document why
   - [ ] P3.4.7 Do not label rule-based functionality as AI
 
-## P4 — UI Fixes & Polish
+### P3.5 Dashboard tool catalogue (completed)
+- [x] P3.5.1 Display all 16 unique planned tool entries (5 active + 11 upcoming)
+- [x] P3.5.2 Group tools into 5 categories
+- [x] P3.5.3 Show active-count / Coming Soon badges
+- [x] P3.5.4 Add tool search and category filters
+- [x] P3.5.5 Remove duplicate Protect PDF entry
+- [x] P3.5.6 Prevent upcoming cards from navigating to missing tool pages
+- [x] P3.5.7 Responsive grid styling implemented (wide desktop 4 columns, desktop 3, tablet 2, mobile 1 as designed)
+- [x] P3.5.8 Frontend production build passes after dashboard update
+- [ ] P3.5.9 Verify search, filters, upcoming-card behaviour, and responsive breakpoints in browser
 
-- [ ] **P4.1 Functional testing**
-  - [ ] P4.1.1 Test every implemented tool's success path
-  - [ ] P4.1.2 Test unsupported and malformed files
-  - [ ] P4.1.3 Test empty inputs and invalid page ranges
-  - [ ] P4.1.4 Test processing failures and oversized files
-  - [ ] P4.1.5 Verify output opens and content is correct
-  - [ ] P4.1.6 Verify download filename and file integrity
-- [ ] **P4.2 UI polish**
-  - [ ] P4.2.1 Fix dashboard spacing and alignment
-  - [ ] P4.2.2 Make cards and tool pages visually consistent
-  - [ ] P4.2.3 Polish forms, buttons and icons
-  - [ ] P4.2.4 Polish loading, success and error states
-  - [ ] P4.2.5 Verify preview and download flow
-- [ ] **P4.3 Responsive checks**
-  - [ ] P4.3.1 Verify desktop layout
-  - [ ] P4.3.2 Verify tablet layout
-  - [ ] P4.3.3 Verify mobile layout
-  - [ ] P4.3.4 Fix navigation, overflow and scrolling
-  - [ ] P4.3.5 Verify touch targets and file selection
+## P4 — Quality Assurance & UI Polish
+
+- [x] **P4.1 Input validation and error handling**
+  - [x] P4.1.1 Empty uploads and invalid file types tested for all 5 active tools
+  - [x] P4.1.2 Corrupted PDFs tested; clear validation errors returned
+  - [x] P4.1.3 Password-protected PDFs tested; unsupported-file errors returned
+  - [x] P4.1.4 Invalid page values/ranges tested (including zero, negative, malformed, reversed, and out-of-range pages)
+  - [x] P4.1.5 Minimum/maximum file-count cases tested (including image/PDF upper bounds)
+  - [ ] P4.1.6 Large-file and request-size restriction behaviour verified — **not verified; previous large-file test was explicitly skipped**
+  - [x] P4.1.7 API error messages are surfaced in the UI
+- [x] **P4.2 Automated checks**
+  - [x] P4.2.1 Backend test suite: 35 passed (one non-blocking StarletteDeprecationWarning)
+  - [x] P4.2.2 Frontend production build passes after dashboard changes
+- [x] **P4.3 Existing-tool regression pass**
+  - [x] P4.3.1 Images to PDF manually tested
+  - [x] P4.3.2 Merge PDFs manually tested
+  - [x] P4.3.3 Split / Extract Pages manually tested
+  - [x] P4.3.4 Rotate PDF manually tested
+  - [x] P4.3.5 Extract Text manually tested
+- [~] **P4.4 Responsive and interaction verification**
+  - [ ] P4.4.1 Verify dashboard on desktop/wide desktop
+  - [ ] P4.4.2 Verify tablet layout
+  - [ ] P4.4.3 Verify mobile layout and touch targets
+  - [ ] P4.4.4 Verify search and each category filter
+  - [ ] P4.4.5 Verify upcoming cards cannot open missing routes
+  - [ ] P4.4.6 Verify navigation, overflow and scrolling
+  - [ ] P4.4.7 Final check of output filenames, downloaded file integrity, and cleanup behaviour
 
 ## P5 — Deployment
 
-- [ ] **P5.1 Preparation**
-  - [ ] P5.1.1 Create production frontend build
+- [~] **P5.1 Preparation**
+  - [x] P5.1.1 Create production frontend build (latest dashboard build passed)
   - [ ] P5.1.2 Configure production backend startup
   - [ ] P5.1.3 Set production API URL and allowed origins
   - [ ] P5.1.4 Document Python/system dependencies
@@ -209,24 +228,30 @@
   - [ ] P6.3.6 Record live URL
   - [ ] P6.3.7 Record future Android integration notes
 
-## Day-wise Target
+## Current Work Queue
 
-- [ ] **Day 1:** P0 decisions, P1 frontend foundation, P2 backend pipeline
-- [ ] **Day 2:** P3 core PDF tools and end-to-end integration
-- [ ] **Day 3:** P4 polish/testing, P5 deployment, P6 release/docs
+1. [ ] Complete dashboard browser checks: search, all category filters, upcoming cards, and responsive breakpoints.
+2. [ ] Verify request-size / large-file restrictions; do not mark this passed until tested.
+3. [ ] Reconfirm downloaded output integrity and temporary-file cleanup for the active tools.
+4. [ ] Review Git status and commit the dashboard/catalog changes.
+5. [ ] When ready for release, complete production configuration, hosting, live verification, README and release tasks.
+6. [ ] Keep the 11 upcoming tools on hold until explicitly prioritized; do not create their dedicated pages or APIs yet.
 
 ## Master Status
 
 | Phase | Name | Status |
 |---|---|---|
-| P0 | Decisions & Documentation | Not started |
-| P1 | Frontend Foundation | Not started |
-| P2 | Backend Initiation | Not started |
-| P3 | Individual Tool Implementation | Not started |
-| P4 | UI Fixes & Polish | Not started |
-| P5 | Deployment | Not started |
-| P6 | Release & Documentation | Not started |
+| P0 | Decisions & Documentation | Complete (original tool decisions documented) |
+| P1 | Frontend Foundation | Complete for current MVP and dashboard catalogue |
+| P2 | Backend Initiation & active-tool integration | Complete for the 5 active tools |
+| P3 | Individual Tool Implementation | 5 tools complete; other tools deferred/on hold |
+| P4 | Quality Assurance & UI Polish | Core tests/build/regression complete; browser responsive checks and large-file verification pending |
+| P5 | Deployment | Not started; local production build is complete |
+| P6 | Release & Documentation | Pending |
 
-**Current phase:** P0 — Decisions & Documentation  
-**Completed phases:** None  
-**Release rule:** A tool is complete only after processing, UI integration, output validation and download have been tested.
+**Current phase:** P4 — Quality Assurance & UI Polish (verification only; do not expand tool scope yet).  
+**Completed functional tools:** Images to PDF; Merge PDFs; Split / Extract Pages; Rotate PDF Pages; Extract Text.  
+**Dashboard catalogue:** 16 unique tools total — 5 active, 11 Coming Soon. Protect PDF appears once.  
+**On hold:** Dedicated pages, APIs and processing logic for all 11 upcoming tools.  
+**Known unverified item:** Large-file/request-size restrictions (P4.1.6).  
+**Release rule:** A tool is complete only after processing, UI integration, input/error testing, output validation and download have been tested. Do not mark deployment or live verification complete until it has actually occurred.
